@@ -1,0 +1,1 @@
+All documentation for the class thesistu is done via the pdf file [thesis.pdf](https://github.com/MaximilianHoheiser/thesisLaTeX/blob/master/thesisLaTeX.pdf) and a example of the possibilities and the layout is provieded with the file [example.pdf](https://github.com/MaximilianHoheiser/thesisLaTeX/blob/master/example/example.pdf)
